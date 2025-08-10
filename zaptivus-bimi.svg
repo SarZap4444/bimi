@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Background circle (brand color) -->
+  <circle cx="128" cy="128" r="124" fill="#0D5DF5"/>
+  <!-- Inner ring for depth -->
+  <circle cx="128" cy="128" r="108" fill="#0A49C2"/>
+  <!-- Stylized Z / bolt -->
+  <path d="M 88 68 L 196 68 L 122 140 L 170 140 L 60 188 L 118 112 L 72 112 Z"
+        fill="#FFFFFF"/>
+</svg>
